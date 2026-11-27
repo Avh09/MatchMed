@@ -1,7 +1,7 @@
-# MediMatch
+# MatchMed
 
 ## Overview
-MediMatch is an AI-powered pharmacist’s assistant designed to extract medicine names from handwritten prescriptions using Google Vision AI OCR, classify them using a fine-tuned model, and validate them against a pharmacy’s database for order generation. This project aims to reduce manual errors and enhance pharmacy workflow efficiency.
+MatchMed is an AI-powered pharmacist’s assistant designed to extract medicine names from handwritten prescriptions using Google Vision AI OCR, classify them using a fine-tuned model, and validate them against a pharmacy’s database for order generation. This project aims to reduce manual errors and enhance pharmacy workflow efficiency.
 
 
 ## Installation & Setup
@@ -48,7 +48,7 @@ After extensive research and exploring various open-source OCR toos like EasyOCR
 - [Bio_ClinicalBERT (Pre-trained Model) - (emilyalsentzer/Bio_ClinicalBERT)](https://huggingface.co/emilyalsentzer/Bio_ClinicalBERT)
 
 
-## Workflow of MediMatch
+## Workflow of MatchMed
 
 [ Handwritten Prescription ]  
            |  
